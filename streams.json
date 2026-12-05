@@ -16531,14 +16531,28 @@
   "id": "FCB5BcDs-Mw",
   "title": "【POOL LOOP】最怖と話題のプール異変探しがヤバすぎる【にじさんじ/緋八マナ】",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-05T13:00:56Z",
-  "end": null,
+  "end": "2026-12-05T15:02:50Z",
   "url": "https://www.youtube.com/watch?v=FCB5BcDs-Mw",
-  "thumb": "https://i.ytimg.com/vi/FCB5BcDs-Mw/mqdefault.jpg?v=6b13dfc0",
+  "thumb": "https://i.ytimg.com/vi/FCB5BcDs-Mw/mqdefault.jpg",
   "channel": "緋八マナ / Hibachi Mana【にじさんじ】",
   "own": true,
   "game": "POOL LOOP",
+  "collabs": []
+ },
+ {
+  "id": "SzY0Dw4RKYg",
+  "title": "【朝活雑談】短縮版より短い回があるって信じられるか…？（腰痛のため）【にじさんじ/緋八マナ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-05T22:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=SzY0Dw4RKYg",
+  "thumb": "https://i.ytimg.com/vi/SzY0Dw4RKYg/mqdefault.jpg?v=6b1428d9",
+  "channel": "緋八マナ / Hibachi Mana【にじさんじ】",
+  "own": true,
+  "game": "朝活雑談",
   "collabs": []
  }
 ]
