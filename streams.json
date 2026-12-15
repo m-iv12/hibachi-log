@@ -16624,5 +16624,19 @@
   "own": true,
   "game": "Portal 2",
   "collabs": []
+ },
+ {
+  "id": "4vkKz0uL2b0",
+  "title": "【喋る】しゃべるから来て【にじさんじ/緋八マナ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-15T13:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=4vkKz0uL2b0",
+  "thumb": "https://i.ytimg.com/vi/4vkKz0uL2b0/mqdefault.jpg?v=6b212991",
+  "channel": "緋八マナ / Hibachi Mana【にじさんじ】",
+  "own": true,
+  "game": "喋る",
+  "collabs": []
  }
 ]
