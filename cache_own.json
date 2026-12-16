@@ -14692,11 +14692,11 @@
   "channel": "緋八マナ / Hibachi Mana【にじさんじ】",
   "channel_id": "UCqXxS-9x9Ha_UiH6hG4kh5Q",
   "url": "https://www.youtube.com/watch?v=qvn9Os_8qhs",
-  "thumb": "https://i.ytimg.com/vi/qvn9Os_8qhs/mqdefault.jpg?v=6b1a65ab",
+  "thumb": "https://i.ytimg.com/vi/qvn9Os_8qhs/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-16T12:00:34Z",
-  "end": null,
+  "end": "2026-12-16T13:16:24Z",
   "own": true
  }
 }
